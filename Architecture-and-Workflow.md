@@ -1,5 +1,3 @@
-# Architecture and Workflow
-
 PCC-HAUS consists of five core modules:
 * **sectors**: Dedicated to data partitioning.
 * **distance**: Dedicated to outlier detection.
