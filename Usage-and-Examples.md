@@ -1,5 +1,3 @@
-# Usage and Examples
-
 PCC-HAUS operates in three main steps: preprocessing, inference, and postprocessing. At least one point cloud completion framework must be installed in the system in order to perform the inference step. In addition, a configuration file must be prepared, based on one of the provided presets. Example usage scenarios are provided at the bottom of this page.
 
 ##  Configuration file structure
