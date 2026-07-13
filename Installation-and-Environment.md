@@ -1,5 +1,3 @@
-# Installation and Environment
-
 ## Shared Environment Setup
 The state-of-the-art completion methods included in the **`Third-Party`** directory can be run within a shared Python environment with CUDA support. The following setup has been tested using an Anaconda platform installed on EndeavourOS:
 
