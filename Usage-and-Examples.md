@@ -18,13 +18,16 @@ Parameters related to the point cloud completion framework:
 
 Parameters related to PCC-HAUS processing:
 ```
-"create_variants": repeat the partitioning process with extra offsets
+"create_variants": repeat the partitioning process with four extra offsets
+"skipMerging": disable the leaf node merging step during preprocessing
 "prefix": prefix for files with partitioned data
 "copiedOutputsDir": directory inside <temp_results_dir> to which the point cloud completion results will be copied
 "optimal_points": the exact number of points required for performing point cloud completion
 "max_points": check the paper for "maximum value"
 "remove_duplicates": remove redundant points which occupy virtually the same coordinates as their neighbors
 "max_outlier_distances": values used for outlier removal; each result will be saved to a separate file
+"partitioningType": the partitioning scheme used; default is "QUADTREE", can also be set to "GRID"
+"gridDensity": number of divisions on the X and Y axes, used only if the "GRID" partitioning is selected
 ```
 
 ## Step 1: Preprocessing Partial Data

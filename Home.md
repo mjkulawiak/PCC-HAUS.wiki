@@ -12,7 +12,7 @@ PCC-HAUS operates in three main steps: preprocessing, inference, and postprocess
 
 ## Architecture
 PCC-HAUS consists of five core modules:
-* **sectors**: Dedicated to data partitioning.
+* **sector**: Dedicated to data partitioning.
 * **distance**: Dedicated to outlier detection.
 * **pcd_io**: Handles file operations.
 * **common_tools**: Contains shared utilities.
